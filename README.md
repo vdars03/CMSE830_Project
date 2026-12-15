@@ -159,7 +159,7 @@ The application uses Streamlit Community Cloud with `app.py` as the entry point.
 
 ## 14. AI Use Disclosure
 
-I used ChatGPT (OpenAI, GPT-6 family, including GPT-6.2) to assist with project planning, Python and Streamlit code generation, debugging, model evaluation, interpretation and documentation. Representative requests included developing the analytical notebook, comparing regression models, investigating zero-grade outcomes, integrating notebook results into Streamlit and updating the README. I ran the analysis, examined the outputs and tested all seven application pages locally. The final submission should reflect my understanding of the methods, results and limitations.
+ChatGPT was used to assist with code development, debugging, analytical workflows, application development, and documentation. AI-generated suggestions were reviewed through code execution, output evaluation, and application testing.
 
 ## 15. References
 
